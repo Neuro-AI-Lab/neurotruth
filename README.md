@@ -1,6 +1,27 @@
-# NeuroTruth
+# Project - NeuroTruth
 
-Last updated: 2026-07-19
+- **Period (publicly disclosable scope)**: 2026.03.26 – 2026.07.19
+- **Title**: NeuroTruth: Real-time Craving Detection and Closed-loop Intervention Agent for Alcohol Use Disorder via Multimodal Bio-Linguistic Incongruence Decoding
+
+## Role and Contributions
+- **Team Lead**: Dae Hyeon Kim (dhkim1016.kr@gmail.com)
+- **Role**: Research proposal, closed-loop system design, agent system, lightweight real-time model
+
+**Key Contributions**
+- Built the LLM agent system for state inference and closed-loop intervention
+- Built RAG-based evidence grounding
+- Developed a lightweight real-time multimodal craving model
+
+> Agent, RAG, and model research code is kept private pending paper review. This repository hosts the integrated service prototype publicly disclosable.
+
+**Skills**: LLM, RAG, STT/TTS, FastAPI, PostgreSQL, Docker, AWS Bedrock
+
+**Collaboration**
+- Smartphone and wearable watch signal acquisition APIs
+- Mobile app development
+- Clinicians' Consulting
+- Agent System Security
+
 
 NeuroTruth is an authenticated wearable-assisted supportive intervention research prototype. It is intended for people receiving CBT or willing to seek treatment who need ongoing records and dialogue support in craving situations; it is not a treatment, diagnostic, or emergency-response app. A Watch is optional: Android checks connected Wear nodes client-side, uses Watch sensor windows when connected, and otherwise promotes a manual foreground 20-second camera-rPPG action. The FastAPI backend owns patient identity, AES-256-GCM persistence, model/prompt traceability, state inference, reports, and audit records. The React web surface is administrator-only.
 
